@@ -2,9 +2,9 @@
 
 <p align="center"><b><i>A rock-paper-scissors game built with SwiftUI.</i></b></p>
 
-<p align="center"><img src="docs/assets/game.jpg" width="300" alt="Actual Janken iPhone simulator game with emoji opponent, scores and three move buttons"></p>
+<p align="center"><img src="docs/assets/game-mockup.png" width="300" alt="Actual Janken iPhone simulator game with emoji opponent, scores and three move buttons"></p>
 
-*Fresh screenshot of the original game running on iPhone 17 (iOS 27.2), after two successful rounds.*
+*Screenshot of the original game running in the iPhone 17 simulator (iOS 27.2), after two successful rounds, presented in a custom iPhone mockup made in Figma.*
 
 ## Overview
 
