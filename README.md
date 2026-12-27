@@ -1,20 +1,27 @@
 <h1 align="center">Janken</h1>
 
-<p align="center"><b><i>An early SwiftUI rock-paper-scissors game for iOS.</i></b></p>
+<p align="center"><b><i>A rock-paper-scissors game built with SwiftUI.</i></b></p>
 
-Play a round of rock, paper or scissors against a randomized computer opponent. The app tracks both players' scores, displays each round's result, and supports a new round. Originally built in 2021 as a SwiftUI learning project.
+<p align="center"><img src="docs/assets/game.jpg" width="300" alt="Actual Janken iPhone simulator game with emoji opponent, scores and three move buttons"></p>
 
-## Screenshots
+*Fresh screenshot of the original game running on iPhone 17 (iOS 27.2), after two successful rounds.*
 
-<p align="center">
-<a><img src='https://user-images.githubusercontent.com/48802655/107685094-5c003d80-6c82-11eb-99a4-f1ef934b26cd.png' width='220' alt='Original Janken app interface'></a>
-<a><img src='https://user-images.githubusercontent.com/48802655/107685084-5a367a00-6c82-11eb-8ba1-ea5260899b98.png' width='220' alt='Original Janken app interface'></a>
+## Overview
 
-<a><img src='https://user-images.githubusercontent.com/48802655/107685089-5b67a700-6c82-11eb-8780-19a2cf665aa9.png' width='220' alt='Original Janken app interface'></a>
-<a><img src='https://user-images.githubusercontent.com/48802655/107685070-5571c600-6c82-11eb-9346-0d4291ed05dd.png' width='220' alt='Original Janken app interface'></a>
-</p>
+An early iOS learning project from 2021. Play rock, paper or scissors against a randomized computer opponent. Each round updates the player or opponent score, reveals the opponent's move, and shows the outcome.
 
-Original screenshots from the project.
+- Choose a move using one of the three emoji buttons.
+- Continue after the win, loss or draw alert.
+- Reset the scores using the navigation bar button.
+
+The implementation in [ContentView.swift](Janken/ContentView.swift) uses SwiftUI state for the score and opponent's choice. Each round resets the opponent's state:
+
+```swift
+func reset() {
+    thinking = true
+    botChoice = Int.random(in: 0...2)
+}
+```
 
 ## Run locally
 
@@ -24,6 +31,6 @@ cd Janken
 open Janken.xcodeproj
 ```
 
-Select the Janken target and an iOS Simulator in Xcode. The project's historical deployment target is iOS 14; compatibility with the latest SDK has not been verified.
+Select Janken and an iOS simulator. The original project targets iOS 14; for the fresh capture, the local deployment target was raised to iOS 15 for the current Xcode SDK, with no changes to the Swift game code.
 
 [MIT License](LICENSE).
